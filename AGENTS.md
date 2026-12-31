@@ -12,7 +12,7 @@ Conventions for coding agents in this Vintage Story Wayfinding mod repo. Describ
   - `Wayfinding.Pathing.Testing/` — test doubles (`FakeGrid`, `ReferenceSearch`). Never shipped.
   - `Wayfinding.Pathing.Tests/` and `Wayfinding.Tests/` — xUnit. `Wayfinding.Tests` links `Wayfinding/Infra/*.cs`.
 - There is no `Directory.Build.*`. Game-reference guards are copied per project; keep those copies identical.
-- Shared setup (`*.csproj` layout, `global.json`, `Directory.Build.*`, `.sln`, workflows, `scripts/bootstrap-box.sh`) changes only with Senior Engineer's OK.
+- Shared build, CI, and bootstrap changes (`*.csproj` layout, `global.json`, `Directory.Build.*`, `.sln`, workflows, `scripts/bootstrap-box.sh`) need the Eng Lead's OK.
 
 ## Build and test
 
@@ -90,5 +90,5 @@ No licensed game client runs in agents. In-game checks go to Linear FDY-60 (Jako
 - Treat Unknown terrain as walkable or as `MoveVerdict.Ok`.
 - Show a player who fails `ITeammateVisibility`.
 - Start gated Phase 2b work, or resume paused Wayfinding work, without Jakob's OK.
-- Change shared build setup without Senior Engineer's OK.
+- Change shared build, CI, or bootstrap setup without the Eng Lead's OK.
 - Merge without the assigned reviewer's approval at the current head sha and green required checks.

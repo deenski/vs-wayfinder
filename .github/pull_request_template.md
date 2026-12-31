@@ -31,7 +31,7 @@ With two reviewers, both review the same head at the same time, and the author b
 ## Safety
 
 - [ ] No game files, game DLLs, server archives, or secrets are added or referenced outside `$(VINTAGE_STORY)`
-- [ ] Shared setup touched? If yes, Senior Engineer is the assigned reviewer.
+- [ ] Shared setup touched? If yes, the Eng Lead's OK is required.
 
 ## Merge
 
